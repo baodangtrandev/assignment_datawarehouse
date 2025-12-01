@@ -1,0 +1,28 @@
+ticker,companyName,exchange,sector
+EIB,Eximbank,VNINDEX,Ngân hàng
+KLB,KienlongBank,UpcomIndex,Ngân hàng
+BAB,Ngân hàng Bắc Á,HNXIndex,Ngân hàng
+ABB,Ngân hàng An Bình,UpcomIndex,Ngân hàng
+HDB,HDBank,VNINDEX,Ngân hàng
+LPB,LPBank,VNINDEX,Ngân hàng
+BID,BIDV,VNINDEX,Ngân hàng
+BVB,Ngân hàng Bản Việt - BVBank,UpcomIndex,Ngân hàng
+CTG,VietinBank,VNINDEX,Ngân hàng
+ACB,ACB,VNINDEX,Ngân hàng
+MBB,MBBank,VNINDEX,Ngân hàng
+OCB,Ngân hàng Phương Đông,VNINDEX,Ngân hàng
+SSB,SeABank,VNINDEX,Ngân hàng
+STB,Sacombank,VNINDEX,Ngân hàng
+PGB,PG Bank,UpcomIndex,Ngân hàng
+NAB,Ngân hàng Nam Á,VNINDEX,Ngân hàng
+MSB,MSB Bank,VNINDEX,Ngân hàng
+TCB,Techcombank,VNINDEX,Ngân hàng
+SHB,SHB,VNINDEX,Ngân hàng
+NVB,Ngân hàng Quốc Dân,HNXIndex,Ngân hàng
+SGB,Sài Gòn Công thương,UpcomIndex,Ngân hàng
+TPB,TPBank,VNINDEX,Ngân hàng
+VPB,VPBank,VNINDEX,Ngân hàng
+VIB,VIBBank,VNINDEX,Ngân hàng
+VAB,Ngân hàng Việt Á,VNINDEX,Ngân hàng
+VCB,Vietcombank,VNINDEX,Ngân hàng
+VBB,VietBank,UpcomIndex,Ngân hàng

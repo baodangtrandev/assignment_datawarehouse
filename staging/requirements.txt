@@ -1,0 +1,6 @@
+#Fiinquant library: pip install --extra-index-url https://fiinquant.github.io/fiinquantx/simple fiinquantx
+# Then update new version: pip install --upgrade --extra-index-url https://fiinquant.github.io/fiinquantx/simple fiinquantx
+pandas
+numpy
+yfinance
+matplotlib
