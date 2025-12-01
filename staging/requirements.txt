@@ -4,3 +4,5 @@ pandas
 numpy
 yfinance
 matplotlib
+sqlalchemy
+pandas_ta
